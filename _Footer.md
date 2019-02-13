@@ -1,1 +1,1 @@
-&copy; 2019 WinTen Dev, And Contributors.
+&copy; 2019 WinTenDev OSS, and contributors.
